@@ -18,7 +18,7 @@
   ],
   "license": "MIT",
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "jest"
   },
   "dependencies": {
